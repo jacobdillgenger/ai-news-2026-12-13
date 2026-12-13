@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:40 | 1 | [2026-12-13_0440.md](2026-12-13_0440.md) | Процессоры Intel получат поддержку Wi-Fi 8 c выходом семейства Razor Lake |
 | 04:20 | 2 | [2026-12-13_0420.md](2026-12-13_0420.md) | Более 200 криптографов выступили против ограничений Anthropic на использование Claude |
 | 03:56 | 2 | [2026-12-13_0356.md](2026-12-13_0356.md) | Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI |
 | 03:08 | 1 | [2026-12-13_0308.md](2026-12-13_0308.md) | В Якутии планируют построить ИИ-ЦОД мощностью до 100 МВт |
