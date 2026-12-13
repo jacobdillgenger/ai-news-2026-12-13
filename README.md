@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **118** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **124** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:39 | 6 | [2026-12-13_2039.md](2026-12-13_2039.md) | Астрофизики рассчитали, как могут разрушаться твёрдые звёзды при слиянии |
 | 20:10 | 2 | [2026-12-13_2010.md](2026-12-13_2010.md) | Anthropic-Umfrage zeigt KI-Sorge: Menschen fürchten, das Denken zu verlernen |
 | 19:46 | 4 | [2026-12-13_1946.md](2026-12-13_1946.md) | Шесть портов Ethernet, производительность 2070 TFLOPS и работа в -20 °C. Представлен необ… |
 | 19:18 | 1 | [2026-12-13_1918.md](2026-12-13_1918.md) | Обычные шаровые мельницы могут помочь создать аккумуляторы нового поколения |
