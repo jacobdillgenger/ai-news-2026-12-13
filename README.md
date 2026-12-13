@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **36** digests · **84** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **37** digests · **86** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:19 | 2 | [2026-12-13_1619.md](2026-12-13_1619.md) | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch |
 | 16:01 | 7 | [2026-12-13_1601.md](2026-12-13_1601.md) | AI keeps stranding hikers in the wilderness: ‘Talk to a human’ |
 | 15:31 | 2 | [2026-12-13_1531.md](2026-12-13_1531.md) | Лучшая модель персонального ИИ-агента успешно выполнила только 27,6% длительных заданий |
 | 15:12 | 3 | [2026-12-13_1512.md](2026-12-13_1512.md) | Сооснователь SMIC признал: Китай отстал от TSMC на 5–6 лет в производстве чипов |
