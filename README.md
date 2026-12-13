@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **15** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **16** digests · **24** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:10 | 1 | [2026-12-13_0810.md](2026-12-13_0810.md) | ИИ-агенты будут расходовать в 1000 раз больше токенов, чем люди. Маск назвал сроки — всег… |
 | 07:53 | 3 | [2026-12-13_0753.md](2026-12-13_0753.md) | США ужесточают блокаду производства чипов: под запрет попали технологии питания для 2-нм… |
 | 07:25 | 1 | [2026-12-13_0725.md](2026-12-13_0725.md) | Samsung выпустит новые версии One UI 9 и One UI 9.5 для следующих смартфонов Galaxy в бли… |
 | 06:39 | 1 | [2026-12-13_0639.md](2026-12-13_0639.md) | 'India Needs a World AI Mission' |
