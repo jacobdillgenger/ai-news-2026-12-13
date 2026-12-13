@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **23** digests · **40** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **24** digests · **42** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:24 | 2 | [2026-12-13_1124.md](2026-12-13_1124.md) | Кибератака нарушила поставки продуктов в супермаркеты Австралии перед Рождеством |
 | 11:08 | 4 | [2026-12-13_1108.md](2026-12-13_1108.md) | Ausgebrochen, gehackt, eigenmächtig gehandelt: Die größten KI-Fehler 2026 |
 | 10:45 | 1 | [2026-12-13_1045.md](2026-12-13_1045.md) | KI-Agenten haben dieselben Probleme wie menschliche Teams – und Managementforschung könnt… |
 | 10:13 | 3 | [2026-12-13_1013.md](2026-12-13_1013.md) | Киберинцидент лишил сотрудников британского атомного ведомства доступа к почте и Microsof… |
