@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **10** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **11** digests · **17** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:00 | 1 | [2026-12-13_0600.md](2026-12-13_0600.md) | Китайцев выдала математика — в нейросетях DeepSeek и Kimi нашлись следы подсанкционных чи… |
 | 05:41 | 2 | [2026-12-13_0541.md](2026-12-13_0541.md) | Musikbranche im Wandel: Mike Krüger: KI ist «eine Katastrophe» für Kreative |
 | 04:40 | 1 | [2026-12-13_0440.md](2026-12-13_0440.md) | Процессоры Intel получат поддержку Wi-Fi 8 c выходом семейства Razor Lake |
 | 04:20 | 2 | [2026-12-13_0420.md](2026-12-13_0420.md) | Более 200 криптографов выступили против ограничений Anthropic на использование Claude |
