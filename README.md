@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **75** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **77** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:31 | 2 | [2026-12-13_1531.md](2026-12-13_1531.md) | Лучшая модель персонального ИИ-агента успешно выполнила только 27,6% длительных заданий |
 | 15:12 | 3 | [2026-12-13_1512.md](2026-12-13_1512.md) | Сооснователь SMIC признал: Китай отстал от TSMC на 5–6 лет в производстве чипов |
 | 14:52 | 3 | [2026-12-13_1452.md](2026-12-13_1452.md) | Huawei готова полностью рассекретить собственную память HBM с 4096-битной шиной — все под… |
 | 14:25 | 1 | [2026-12-13_1425.md](2026-12-13_1425.md) | Messy, open-ended tasks might not be the permanent wall for AI that critics expect |
