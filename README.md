@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:25 | 1 | [2026-12-13_0725.md](2026-12-13_0725.md) | Samsung выпустит новые версии One UI 9 и One UI 9.5 для следующих смартфонов Galaxy в бли… |
 | 06:39 | 1 | [2026-12-13_0639.md](2026-12-13_0639.md) | 'India Needs a World AI Mission' |
 | 06:16 | 1 | [2026-12-13_0616.md](2026-12-13_0616.md) | « Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada… |
 | 06:00 | 1 | [2026-12-13_0600.md](2026-12-13_0600.md) | Китайцев выдала математика — в нейросетях DeepSeek и Kimi нашлись следы подсанкционных чи… |
