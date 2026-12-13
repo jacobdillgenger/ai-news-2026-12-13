@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **116** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **118** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:10 | 2 | [2026-12-13_2010.md](2026-12-13_2010.md) | Anthropic-Umfrage zeigt KI-Sorge: Menschen fürchten, das Denken zu verlernen |
 | 19:46 | 4 | [2026-12-13_1946.md](2026-12-13_1946.md) | Шесть портов Ethernet, производительность 2070 TFLOPS и работа в -20 °C. Представлен необ… |
 | 19:18 | 1 | [2026-12-13_1918.md](2026-12-13_1918.md) | Обычные шаровые мельницы могут помочь создать аккумуляторы нового поколения |
 | 18:59 | 1 | [2026-12-13_1859.md](2026-12-13_1859.md) | 25 лет исследований шли не в том направлении: найден путь к более долговечным литий-марга… |
