@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **69** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **72** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:52 | 3 | [2026-12-13_1452.md](2026-12-13_1452.md) | Huawei готова полностью рассекретить собственную память HBM с 4096-битной шиной — все под… |
 | 14:25 | 1 | [2026-12-13_1425.md](2026-12-13_1425.md) | Messy, open-ended tasks might not be the permanent wall for AI that critics expect |
 | 14:09 | 4 | [2026-12-13_1409.md](2026-12-13_1409.md) | Historiker lässt GPT-6.3 Astra 200.000 Mikrofilm-Bilder für 100 Dollar scannen |
 | 13:42 | 6 | [2026-12-13_1342.md](2026-12-13_1342.md) | Компьютер со 192 ГБ ОЗУ в очень компактном корпусе: представлен Minix ER949 на базе Ryzen… |
