@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **86** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **87** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:40 | 1 | [2026-12-13_1640.md](2026-12-13_1640.md) | Researchers found that video games like Tetris can hinder AI cyberattacks |
 | 16:19 | 2 | [2026-12-13_1619.md](2026-12-13_1619.md) | Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch |
 | 16:01 | 7 | [2026-12-13_1601.md](2026-12-13_1601.md) | AI keeps stranding hikers in the wilderness: ‘Talk to a human’ |
 | 15:31 | 2 | [2026-12-13_1531.md](2026-12-13_1531.md) | Лучшая модель персонального ИИ-агента успешно выполнила только 27,6% длительных заданий |
