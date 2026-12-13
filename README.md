@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **58** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **64** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:42 | 6 | [2026-12-13_1342.md](2026-12-13_1342.md) | Компьютер со 192 ГБ ОЗУ в очень компактном корпусе: представлен Minix ER949 на базе Ryzen… |
 | 13:12 | 4 | [2026-12-13_1312.md](2026-12-13_1312.md) | Обойдемся без Nvidia: вице-президент Huawei заявил, что уже в 2027 году китайские компани… |
 | 12:54 | 3 | [2026-12-13_1254.md](2026-12-13_1254.md) | Anthropic’s Dario Amodei Rips Into His Peers, Saying They Lack a Real Understanding of th… |
 | 12:34 | 4 | [2026-12-13_1234.md](2026-12-13_1234.md) | I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here |
