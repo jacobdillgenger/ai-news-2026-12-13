@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **9** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:56 | 2 | [2026-12-13_0356.md](2026-12-13_0356.md) | Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI |
 | 03:08 | 1 | [2026-12-13_0308.md](2026-12-13_0308.md) | В Якутии планируют построить ИИ-ЦОД мощностью до 100 МВт |
 | 02:38 | 3 | [2026-12-13_0238.md](2026-12-13_0238.md) | ИИ-бум оказался не таким масштабным: две трети заявок на подключение дата-центров в Техас… |
 | 02:20 | 1 | [2026-12-13_0220.md](2026-12-13_0220.md) | Ethernet выходит на новый уровень: утверждён стандарт со скоростью 1,6 Тбит/с |
