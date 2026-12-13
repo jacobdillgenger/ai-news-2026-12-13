@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **44** digests · **111** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **45** digests · **112** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:18 | 1 | [2026-12-13_1918.md](2026-12-13_1918.md) | Обычные шаровые мельницы могут помочь создать аккумуляторы нового поколения |
 | 18:59 | 1 | [2026-12-13_1859.md](2026-12-13_1859.md) | 25 лет исследований шли не в том направлении: найден путь к более долговечным литий-марга… |
 | 18:37 | 5 | [2026-12-13_1837.md](2026-12-13_1837.md) | Samsung наступает на пятки SK hynix — разрыв на рынке памяти HBM для ИИ сократился втрое… |
 | 18:19 | 4 | [2026-12-13_1819.md](2026-12-13_1819.md) | Геминиды достигнут пика в ночь на 14 декабря: под тёмным небом можно увидеть до 50 метеор… |
