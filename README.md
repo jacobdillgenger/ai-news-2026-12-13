@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **31** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **32** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:51 | 1 | [2026-12-13_0951.md](2026-12-13_0951.md) | "Entscheidung über Leben oder Tod in 20 Sekunden": Warnung vor mehr Zivilopfern durch mil… |
 | 09:23 | 1 | [2026-12-13_0923.md](2026-12-13_0923.md) | Mutmaßlich KI-gestützte Cyberangriffe: Mary­land ruft Notstand aus und setzt Natio­nal­ga… |
 | 08:56 | 4 | [2026-12-13_0856.md](2026-12-13_0856.md) | Смартфоны подорожают еще сильнее, а продажи упадут. Huawei предупредила о двух годах проб… |
 | 08:32 | 2 | [2026-12-13_0832.md](2026-12-13_0832.md) | Билл Гейтс: кибератаки с использованием ИИ будут происходить каждую неделю |
