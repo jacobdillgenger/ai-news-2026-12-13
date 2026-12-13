@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **47** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:34 | 4 | [2026-12-13_1234.md](2026-12-13_1234.md) | I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here |
 | 12:10 | 2 | [2026-12-13_1210.md](2026-12-13_1210.md) | ИИ-бум перевернул рынок электроники: компьютеры дорожают быстрее большинства товаров |
 | 11:46 | 3 | [2026-12-13_1146.md](2026-12-13_1146.md) | How decades of human management research could guide the design of AI agent teams |
 | 11:24 | 2 | [2026-12-13_1124.md](2026-12-13_1124.md) | Кибератака нарушила поставки продуктов в супермаркеты Австралии перед Рождеством |
