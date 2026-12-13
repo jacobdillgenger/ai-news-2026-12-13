@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **51** digests · **131** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **52** digests · **133** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:52 | 2 | [2026-12-13_2252.md](2026-12-13_2252.md) | Next year, Apple could launch smart glasses and so many iPhones |
 | 21:53 | 2 | [2026-12-13_2153.md](2026-12-13_2153.md) | Учёные раскрыли полный путь производства паклитаксела и заставили табак вырабатывать прот… |
 | 21:26 | 2 | [2026-12-13_2126.md](2026-12-13_2126.md) | Физики пересмотрели ограничения на возможные новые взаимодействия нейтрино и ослабили их… |
 | 21:02 | 3 | [2026-12-13_2102.md](2026-12-13_2102.md) | Новый анализ показал, что сигнал слияния чёрных дыр не позволяет напрямую измерить свойст… |
