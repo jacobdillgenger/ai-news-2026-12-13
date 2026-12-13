@@ -1,10 +1,11 @@
 # AI News · 13 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **53** digests · **134** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **54** digests · **135** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:42 | 1 | [2026-12-13_2342.md](2026-12-13_2342.md) | Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident |
 | 23:21 | 1 | [2026-12-13_2321.md](2026-12-13_2321.md) | How to get better results from Claude |
 | 22:52 | 2 | [2026-12-13_2252.md](2026-12-13_2252.md) | Next year, Apple could launch smart glasses and so many iPhones |
 | 21:53 | 2 | [2026-12-13_2153.md](2026-12-13_2153.md) | Учёные раскрыли полный путь производства паклитаксела и заставили табак вырабатывать прот… |
